@@ -12,7 +12,7 @@ dependencies = [
   "onnx==1.23.2",
   "onnxruntime==1.31.1",
   "onnxscript==0.7.2",
-  "torch==2.14.1",
+  "torch==2.15.0",
   "mlflow-skinny==3.17.2",
 ]
 
